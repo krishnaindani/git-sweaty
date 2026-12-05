@@ -9410,5 +9410,44 @@
     "start_date_local": "2026-12-03T14:52:07Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 11289.1,
+    "elevation_gain": 0.0,
+    "id": "21232138050",
+    "moving_time": 5610.0,
+    "name": "7mi Long Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-04T15:37:33Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21241044488",
+    "moving_time": 1100.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-05T08:51:16Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 1991.2,
+    "elevation_gain": 12.0,
+    "id": "21241044601",
+    "moving_time": 1415.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-05T09:09:42Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
