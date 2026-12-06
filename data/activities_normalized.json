@@ -9449,5 +9449,18 @@
     "start_date_local": "2026-12-05T09:09:42Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 10017.9,
+    "elevation_gain": 0.0,
+    "id": "21253990680",
+    "moving_time": 4512.0,
+    "name": "5.5mi Easy Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-06T10:05:07Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
