@@ -6587,6 +6587,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21299401406",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 7,
+      "name": "Friday Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21310228327",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -10082,6 +10091,15 @@
           "distance": 12126.7,
           "elevation_gain": 0.0,
           "moving_time": 5707.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21310228327"
+          ],
+          "count": 1,
+          "distance": 10077.2,
+          "elevation_gain": 0.0,
+          "moving_time": 4615.0
         }
       },
       "StairStepper": {
@@ -12345,7 +12363,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T07:29:55.887159+00:00",
+  "generated_at": "2026-12-12T07:28:00.328812+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/155607448",
   "repo": "krishnaindani/git-sweaty",

@@ -9514,5 +9514,18 @@
     "start_date_local": "2026-12-10T07:43:49Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 10077.2,
+    "elevation_gain": 0.0,
+    "id": "21310228327",
+    "moving_time": 4615.0,
+    "name": "Friday Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-11T07:16:35Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
