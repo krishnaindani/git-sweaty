@@ -6596,6 +6596,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21310228327",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 7,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21327668015",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 8,
+      "name": "Morning Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21327668019",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11093,6 +11111,15 @@
           "distance": 2400.1,
           "elevation_gain": 7.0,
           "moving_time": 1759.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21327668019"
+          ],
+          "count": 1,
+          "distance": 1486.4,
+          "elevation_gain": 0.0,
+          "moving_time": 1299.0
         }
       },
       "WeightTraining": {
@@ -12229,6 +12256,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3725.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21327668015"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1768.0
         }
       },
       "Workout": {
@@ -12363,7 +12399,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:51:52.042627+00:00",
+  "generated_at": "2026-12-14T05:28:58.091572+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/155607448",
   "repo": "krishnaindani/git-sweaty",
