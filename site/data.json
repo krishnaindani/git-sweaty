@@ -6650,6 +6650,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21372940917",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 9,
+      "name": "Morning Snowshoe",
+      "subtype": "Workout",
+      "type": "Workout",
+      "url": "https://www.strava.com/activities/21402029100",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12456,6 +12465,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 642.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21402029100"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 6455.0
         }
       },
       "Yoga": {
@@ -12471,7 +12489,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:34:39.109052+00:00",
+  "generated_at": "2026-12-19T19:01:20.791926+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/155607448",
   "repo": "krishnaindani/git-sweaty",
