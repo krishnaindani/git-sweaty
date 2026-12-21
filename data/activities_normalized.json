@@ -9618,5 +9618,31 @@
     "start_date_local": "2026-12-19T09:46:23Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 1281.8,
+    "elevation_gain": 74.0,
+    "id": "21414130743",
+    "moving_time": 563.0,
+    "name": "Lunch Alpine Ski",
+    "raw_activity_type": "AlpineSki",
+    "raw_type": "AlpineSki",
+    "start_date_local": "2026-12-20T12:03:45Z",
+    "type": "AlpineSki",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 128.6,
+    "elevation_gain": 25.0,
+    "id": "21414710052",
+    "moving_time": 120.0,
+    "name": "Morning Alpine Ski",
+    "raw_activity_type": "AlpineSki",
+    "raw_type": "AlpineSki",
+    "start_date_local": "2026-12-20T10:29:22Z",
+    "type": "AlpineSki",
+    "year": 2026
   }
 ]
