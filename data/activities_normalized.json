@@ -9644,5 +9644,18 @@
     "start_date_local": "2026-12-20T10:29:22Z",
     "type": "AlpineSki",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 1609.3,
+    "elevation_gain": 0.0,
+    "id": "21434050523",
+    "moving_time": 1320.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-21T07:18:00Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
