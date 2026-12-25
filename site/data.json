@@ -6695,6 +6695,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21445769491",
       "year": 2026
+    },
+    {
+      "date": "2026-12-24",
+      "hour": 18,
+      "name": "Evening Physical Therapy",
+      "subtype": "PhysicalTherapy",
+      "type": "PhysicalTherapy",
+      "url": "https://www.strava.com/activities/21460007515",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -8576,6 +8585,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 233.0
+        },
+        "2026-12-24": {
+          "activity_ids": [
+            "21460007515"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 307.0
         }
       },
       "Rowing": {
@@ -12555,7 +12573,7 @@
       }
     }
   },
-  "generated_at": "2026-12-24T20:30:14.224597+00:00",
+  "generated_at": "2026-12-25T20:27:09.057789+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/155607448",
   "repo": "krishnaindani/git-sweaty",

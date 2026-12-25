@@ -9670,5 +9670,18 @@
     "start_date_local": "2026-12-23T08:22:39Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21460007515",
+    "moving_time": 307.0,
+    "name": "Evening Physical Therapy",
+    "raw_activity_type": "Workout",
+    "raw_type": "PhysicalTherapy",
+    "start_date_local": "2026-12-24T18:15:09Z",
+    "type": "PhysicalTherapy",
+    "year": 2026
   }
 ]
