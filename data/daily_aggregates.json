@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:27:09.045223+00:00",
+  "generated_at": "2026-12-26T19:18:41.119733+00:00",
   "years": {
     "2024": {
       "Walk": {
@@ -1888,6 +1888,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 307.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21468477691"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 132.0
         }
       },
       "Rowing": {
@@ -5852,6 +5861,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 6455.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21468736575"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 66.0
         }
       },
       "Yoga": {
